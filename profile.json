@@ -1,0 +1,33 @@
+{
+  "username": "Amit-kumar-Yadav14",
+  "name": "AMIT",
+  "tagline": "Builds LLM apps, RAG pipelines & AI agents",
+  "location": "Jaipur, India",
+  "status": "open to AI/ML internships",
+  "avatar": "auto",
+  "about": [
+    {"msg": "now: building agentic RAG + MCP projects, open to AI/ML internships", "when": "now"},
+    {"msg": "built AarogyaTwin-X: diabetes glucose forecasting with conformal prediction", "when": "2026"},
+    {"msg": "built DocuPulse-AI: agentic hybrid-RAG knowledge engine", "when": "2026"},
+    {"msg": "interned: Applied AI at CSRBOX + IBM SkillsBuild (AICTE)", "when": "Jan 2026"},
+    {"msg": "learning: LangChain, LangGraph, PyTorch, FastAPI, Docker", "when": "2025"},
+    {"msg": "init: AI & Data Science, Jaipur", "when": "2024"}
+  ],
+  "stack": [
+    "Python", "JavaScript", "SQL", "C",
+    "FastAPI", "React", "Node.js", "MongoDB",
+    "PyTorch", "scikit-learn", "LangChain", "LangGraph",
+    "HuggingFace", "Docker", "Git", "Linux"
+  ],
+  "projects": [
+    {"repo": "AarogyaTwin-X", "lang": "Python",
+     "desc": "Diabetes glucose forecasting AI: calibrated 30/60/120 min forecasts, conformal bands, safety abstention."},
+    {"repo": "PORTFOLIO-", "lang": "HTML",
+     "desc": "Personal portfolio: full-stack AI projects and data analysis work."}
+  ],
+  "socials": {
+    "portfolio": "",
+    "linkedin": "https://www.linkedin.com/in/Amit-kumar-yadav2112",
+    "email": ""
+  }
+}
