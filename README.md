@@ -27,7 +27,9 @@
 </p>
 
 <p align="center">
+  <a href="https://amit-kumar-yadav14.github.io/PORTFOLIO-/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/social-portfolio.svg"><img src="assets/light/social-portfolio.svg" alt="portfolio"></picture></a>
   <a href="https://www.linkedin.com/in/Amit-kumar-yadav2112"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/social-linkedin.svg"><img src="assets/light/social-linkedin.svg" alt="linkedin"></picture></a>
+  <a href="mailto:amityadav21122@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/social-email.svg"><img src="assets/light/social-email.svg" alt="email"></picture></a>
 </p>
 
 <p align="center">
