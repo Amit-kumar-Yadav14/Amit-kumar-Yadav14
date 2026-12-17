@@ -1,29 +1,34 @@
 {
   "username": "Amit-kumar-Yadav14",
   "name": "AMIT",
-  "tagline": "Builds LLM apps, RAG pipelines & AI agents",
+  "tagline": "Full-stack & AI developer: web apps, RAG, agents",
   "location": "Jaipur, India",
-  "status": "open to AI/ML internships",
+  "status": "open to SDE & AI/ML internships",
   "avatar": "auto",
   "about": [
-    {"msg": "now: building agentic RAG + MCP projects, open to AI/ML internships", "when": "now"},
-    {"msg": "built AarogyaTwin-X: diabetes glucose forecasting with conformal prediction", "when": "2026"},
-    {"msg": "built DocuPulse-AI: agentic hybrid-RAG knowledge engine", "when": "2026"},
+    {"msg": "now: building web + AI projects, open to SDE & AI/ML roles", "when": "now"},
+    {"msg": "built AarogyaTwin-X: glucose forecasting app (FastAPI + React)", "when": "2026"},
+    {"msg": "built DocuVerify: certificate verification portal (Java, MySQL)", "when": "2026"},
+    {"msg": "built DocuPulse-AI: hybrid-RAG document retrieval service", "when": "2026"},
+    {"msg": "interned: Data Analytics with AI, IBM SkillsBuild (AICTE)", "when": "Sep 2026"},
     {"msg": "interned: Applied AI at CSRBOX + IBM SkillsBuild (AICTE)", "when": "Jan 2026"},
     {"msg": "learning: LangChain, LangGraph, PyTorch, FastAPI, Docker", "when": "2025"},
     {"msg": "init: AI & Data Science, Jaipur", "when": "2024"}
   ],
   "stack": [
-    "Python", "JavaScript", "SQL", "C",
-    "FastAPI", "React", "Node.js", "MongoDB",
-    "PyTorch", "scikit-learn", "LangChain", "LangGraph",
-    "HuggingFace", "Docker", "Git", "Linux"
+    "Python", "Java", "C++", "C", "JavaScript", "TypeScript", "SQL", "Git",
+    "React", "Node.js", "Express", "FastAPI", "REST APIs", "MySQL", "MongoDB", "Firebase",
+    "scikit-learn", "PyTorch", "LangChain", "LangGraph", "RAG", "Docker", "AWS", "Linux"
   ],
   "projects": [
     {"repo": "AarogyaTwin-X", "lang": "Python",
-     "desc": "Diabetes glucose forecasting AI: calibrated 30/60/120 min forecasts, conformal bands, safety abstention."},
+     "desc": "Glucose forecasting web app: 30/60/120 min forecasts with conformal bands."},
+    {"repo": "DOC_verify", "lang": "Java",
+     "desc": "Certificate issue and verification portal: JSP/Servlets, MySQL, SHA-256."},
+    {"repo": "DocuPulse-AI", "lang": "Python",
+     "desc": "Document retrieval service: BM25 + vector search, re-ranking, LangGraph."},
     {"repo": "PORTFOLIO-", "lang": "HTML",
-     "desc": "Personal portfolio: full-stack AI projects and data analysis work."}
+     "desc": "Personal portfolio: AI and data analysis projects."}
   ],
   "socials": {
     "portfolio": "",
